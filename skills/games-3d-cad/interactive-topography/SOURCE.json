@@ -1,0 +1,20 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+  "path": "agent-skills/3d/interactive-topography/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/3d/interactive-topography",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "afc31fbd05312868fbeefa9ad2f3787e438dbd5f9c1eb2c2e84eb462f6dd802c",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "demo/index.html",
+    "demo/preview-feature.jpg",
+    "demo/preview.jpg"
+  ]
+}

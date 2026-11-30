@@ -1,0 +1,20 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+  "path": "agent-skills/game-development/build-retrofuturistic-3d-worlds/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/game-development/build-retrofuturistic-3d-worlds",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "93f62419784a464d048fbb5d83a12acfc769f1f44b691303a3d431d86d874084",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml",
+    "assets/gameplay.jpg",
+    "scripts/coastal-route.mjs"
+  ]
+}

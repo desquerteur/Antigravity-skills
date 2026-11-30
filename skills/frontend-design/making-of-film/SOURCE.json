@@ -1,13 +1,13 @@
 {
   "repository": "MengTo/Skills",
-  "commit": "d5463ad2357e3e1c1480cc00e5b8fe49628a253c",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
   "path": "agent-skills/video-editing/making-of-film/SKILL.md",
-  "url": "https://github.com/MengTo/Skills/tree/d5463ad2357e3e1c1480cc00e5b8fe49628a253c/agent-skills/video-editing/making-of-film",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/video-editing/making-of-film",
   "license": "MIT",
   "license_files": [
     "LICENSE.txt"
   ],
-  "source_sha256": "5b319b12818d9f6ab38449a8e205be8644ca49fd0f3c26e7cc41acd076c84da4",
+  "source_sha256": "b932e0c44602cde5d2cf5af9c80c228766d9a220104f9ddea04b559bfcc2ed53",
   "changes": [
     "Markdown files only; scripts and binary assets omitted per library rule",
     "Added license: MIT to frontmatter"

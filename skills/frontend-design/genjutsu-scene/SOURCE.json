@@ -1,13 +1,13 @@
 {
   "repository": "MengTo/Skills",
-  "commit": "d5463ad2357e3e1c1480cc00e5b8fe49628a253c",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
   "path": "agent-skills/video-editing/genjutsu-scene/SKILL.md",
-  "url": "https://github.com/MengTo/Skills/tree/d5463ad2357e3e1c1480cc00e5b8fe49628a253c/agent-skills/video-editing/genjutsu-scene",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/video-editing/genjutsu-scene",
   "license": "MIT",
   "license_files": [
     "LICENSE.txt"
   ],
-  "source_sha256": "f7d08aff41c234e56b16c80fc35e9aa7c85f5c65f575766414d36b966e62d2c0",
+  "source_sha256": "a32a60b946fef19ad75d87ae42b9f09641b2055e06cb93b5413b6202d5c713df",
   "changes": [
     "Markdown files only; scripts and binary assets omitted per library rule",
     "Added license: MIT to frontmatter"

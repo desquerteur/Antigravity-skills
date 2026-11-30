@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+  "path": "agent-skills/3d/hover-particle-dissolve/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/3d/hover-particle-dissolve",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "fddfa824dd3bdc8e3c05883133b9cea48823cbd4b3737cf7a258718818db0b93",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "demo/assets/Three-LICENSE.txt",
+    "demo/assets/three.min.js",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

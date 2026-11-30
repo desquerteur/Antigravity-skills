@@ -1,0 +1,23 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+  "path": "agent-skills/game-development/image-to-rigged-character/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/game-development/image-to-rigged-character",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "a1935e07591ba229b426e310c041627fb76a54a25829cb17d5e7ff949d31ebae",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml",
+    "assets/viewer.html",
+    "assets/wren-generated-vs-smart-mesh.jpg",
+    "assets/wren-walk-run.jpg",
+    "scripts/inspect-glb.mjs",
+    "scripts/shot.mjs"
+  ]
+}

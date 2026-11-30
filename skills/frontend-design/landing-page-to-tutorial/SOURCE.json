@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+  "path": "agent-skills/video-editing/landing-page-to-tutorial/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/video-editing/landing-page-to-tutorial",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "d2797f34d6aeafe566b5713ca50ea230cd8b313ef21ff06e9dbdf3bc4f7cde9c",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "scripts/check-build.mjs",
+    "scripts/choreo-scroll.mjs",
+    "scripts/spoken.py",
+    "scripts/watch-codex.py"
+  ]
+}

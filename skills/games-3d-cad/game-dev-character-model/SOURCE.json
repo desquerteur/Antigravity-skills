@@ -1,13 +1,13 @@
 {
   "repository": "MengTo/Skills",
-  "commit": "d5463ad2357e3e1c1480cc00e5b8fe49628a253c",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
   "path": "agent-skills/game-development/game-dev-character-model/SKILL.md",
-  "url": "https://github.com/MengTo/Skills/tree/d5463ad2357e3e1c1480cc00e5b8fe49628a253c/agent-skills/game-development/game-dev-character-model",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/game-development/game-dev-character-model",
   "license": "MIT",
   "license_files": [
     "LICENSE.txt"
   ],
-  "source_sha256": "576053f98b2b05593030d4ab563930172c142b957b64886e9a4ad923f3242807",
+  "source_sha256": "54f4e0bba736eba266cc94e2390d1d43055ea8fc923c3d89363ebb1d56477e5e",
   "changes": [
     "Markdown files only; scripts and binary assets omitted per library rule",
     "Added license: MIT to frontmatter"
@@ -16,6 +16,12 @@
     "assets/viewer.html",
     "demo/assets/a-pose-full.jpg",
     "demo/assets/concept.jpg",
+    "demo/assets/engineer-full.jpg",
+    "demo/assets/face-v4-eyes.jpg",
+    "demo/assets/face-v4-profile.jpg",
+    "demo/assets/face-v4-three-quarter.jpg",
+    "demo/assets/hands-back.jpg",
+    "demo/assets/hands-palm.jpg",
     "demo/assets/posed-back.jpg",
     "demo/assets/posed-face.jpg",
     "demo/assets/posed-full.jpg",

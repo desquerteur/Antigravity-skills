@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+  "path": "agent-skills/3d/3d-feature-objects/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/3d/3d-feature-objects",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "3aeee69c74e6a3997ea1a2690bd53e27385a20ac69b3da046d0df512d1ec4cd1",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "demo/assets/Three-LICENSE.txt",
+    "demo/assets/three.min.js",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

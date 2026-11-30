@@ -1,0 +1,29 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+  "path": "agent-skills/video-editing/room-short-9x16/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/video-editing/room-short-9x16",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "fdf12f54de60c5034f7991201f08a6908fd019d17e6f6f813d5058d46865cf1c",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "assets/cover.html",
+    "assets/plan-example.json",
+    "scripts/anim.mjs",
+    "scripts/build.py",
+    "scripts/cover-overlay.mjs",
+    "scripts/cover-shot.mjs",
+    "scripts/export-glb.mjs",
+    "scripts/record-reference-audio.mjs",
+    "scripts/render.py",
+    "scripts/safe_area.py",
+    "scripts/scenes.py",
+    "scripts/shot.mjs"
+  ]
+}
