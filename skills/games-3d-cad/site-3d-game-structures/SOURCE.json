@@ -1,0 +1,17 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ed2b99cf64df306e24bd718c5e213450cc41a586",
+  "path": "agent-skills/game-development/site-3d-game-structures/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ed2b99cf64df306e24bd718c5e213450cc41a586/agent-skills/game-development/site-3d-game-structures",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "8d7bd83ef7e365de2eaedaa2fec9f60482782efb492176d9dc371824e406a6f2",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule"
+  ],
+  "omitted_files": [
+    "LICENSE"
+  ]
+}

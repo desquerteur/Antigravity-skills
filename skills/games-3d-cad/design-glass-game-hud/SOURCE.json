@@ -1,0 +1,17 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ed2b99cf64df306e24bd718c5e213450cc41a586",
+  "path": "agent-skills/game-development/design-glass-game-hud/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ed2b99cf64df306e24bd718c5e213450cc41a586/agent-skills/game-development/design-glass-game-hud",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "d9401b2b15422857f0b59eb1badab8b54f98bc2274e028d9b2022474c98cdf34",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule"
+  ],
+  "omitted_files": [
+    "LICENSE"
+  ]
+}

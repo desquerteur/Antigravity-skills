@@ -1,13 +1,13 @@
 {
   "repository": "MengTo/Skills",
-  "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+  "commit": "ed2b99cf64df306e24bd718c5e213450cc41a586",
   "path": "agent-skills/workflow/release-threeui-demo/SKILL.md",
-  "url": "https://github.com/MengTo/Skills/tree/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b/agent-skills/workflow/release-threeui-demo",
+  "url": "https://github.com/MengTo/Skills/tree/ed2b99cf64df306e24bd718c5e213450cc41a586/agent-skills/workflow/release-threeui-demo",
   "license": "MIT",
   "license_files": [
     "LICENSE.txt"
   ],
-  "source_sha256": "5b1890b800991c99d4a41de628cab080269bd76ffd1a265f9e5653e14601f61f",
+  "source_sha256": "ad2e3f451b1688e942eff6eedfd764da6b01f6582a7a0f498043bbfb321386f0",
   "changes": [
     "Markdown files only; scripts and binary assets omitted per library rule",
     "Added license: MIT to frontmatter"
