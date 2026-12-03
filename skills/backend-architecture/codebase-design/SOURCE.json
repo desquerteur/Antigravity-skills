@@ -1,0 +1,16 @@
+{
+  "repository": "mattpocock/skills",
+  "commit": "58af1d77d729302e277e034758973e42561a63f8",
+  "path": "skills/engineering/codebase-design/SKILL.md",
+  "url": "https://github.com/mattpocock/skills/tree/58af1d77d729302e277e034758973e42561a63f8/skills/engineering/codebase-design",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "362b0bec828219d9f4b08ca7c466164e67253bdd817359258e60d2e9c5692a8f",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: agents/openai.yaml"
+  ]
+}

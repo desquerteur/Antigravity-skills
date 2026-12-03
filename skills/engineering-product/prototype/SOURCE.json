@@ -1,0 +1,16 @@
+{
+  "repository": "mattpocock/skills",
+  "commit": "58af1d77d729302e277e034758973e42561a63f8",
+  "path": "skills/engineering/prototype/SKILL.md",
+  "url": "https://github.com/mattpocock/skills/tree/58af1d77d729302e277e034758973e42561a63f8/skills/engineering/prototype",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "f74ae01f4fc454d3a4ef21271920f1706e626271e715dda0559e489f45c792c3",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: agents/openai.yaml"
+  ]
+}

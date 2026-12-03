@@ -97,3 +97,21 @@ Import notes:
 - Categories mapped: `ui`, `web-design`, `illustration`, `media`, `video-editing` -> `frontend-design`; `3d`, `game-development`, `game-combat` -> `games-3d-cad`; `codex` -> `ai-agents`; `workflow` -> `engineering-product`.
 - No name collisions with existing skills; no skill was overwritten.
 
+
+## Community expansion reviewed on December 3, 2026
+
+48 skills from the most-used community skill repositories (selected by GitHub stars and how often they are shared on X), imported markdown-only and pinned to upstream commits in each `SOURCE.json`. Every imported file was scanned for remote-download/pipe-to-shell commands, encoded payloads, credential paths, telemetry and prompt-injection phrases; all hits were ordinary documentation (e.g. observability guidance). The only script kept, `git-guardrails-claude-code/scripts/block-dangerous-git.sh`, was read in full: it reads hook JSON from stdin and blocks destructive git commands, with no network access.
+
+| Source | Commit | Skills | License |
+| --- | --- | ---: | --- |
+| [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | `000650b` | 1 (`no-ai-slop`) | MIT, Copyright (c) 2026 Peter Yang |
+| [obra/superpowers](https://github.com/obra/superpowers) | `22f0b46` | 13 | MIT, Copyright (c) 2025 Jesse Vincent |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | `58af1d7` | 13 | MIT, Copyright (c) 2026 Matt Pocock |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `57d90c8` | 16 | MIT, Copyright (c) 2025 Addy Osmani |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `5a37a63` | 4 | MIT (declared in README and SKILL.md frontmatter; notice added as `LICENSE.txt`) |
+| [anthropics/skills](https://github.com/anthropics/skills) | `6e83444` | 1 (`claude-api`) | Apache-2.0 (per-package `LICENSE.txt`) |
+
+Not imported in this pass:
+- Name or purpose duplicates of skills already in the library or in this batch (for example Matt Pocock's `tdd` and `code-review`, Addy Osmani's `test-driven-development`, and Anthropic skills that were already imported).
+- Vercel `writing-guidelines` and `web-design-guidelines` (no per-package license declaration), Anthropic `doc-coauthoring` (no license file), Anthropic `docx`/`xlsx`/`pdf`/`pptx` (source-available, not open license), and Anthropic `skill-creator` (depends on omitted scripts).
+- Optional helper scripts (for example the Superpowers brainstorming visual server and executing-plans task helpers) were omitted; each `SOURCE.json` lists them.

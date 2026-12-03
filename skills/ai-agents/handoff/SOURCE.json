@@ -1,0 +1,16 @@
+{
+  "repository": "mattpocock/skills",
+  "commit": "58af1d77d729302e277e034758973e42561a63f8",
+  "path": "skills/productivity/handoff/SKILL.md",
+  "url": "https://github.com/mattpocock/skills/tree/58af1d77d729302e277e034758973e42561a63f8/skills/productivity/handoff",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "739d8fbe3e6ed688581eb62b35f04834822eae47e57bc35a79c8d8dc9ac703d3",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: agents/openai.yaml"
+  ]
+}

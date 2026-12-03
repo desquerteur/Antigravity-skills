@@ -1,0 +1,15 @@
+{
+  "repository": "addyosmani/agent-skills",
+  "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "path": "skills/security-and-hardening/SKILL.md",
+  "url": "https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "61eb8050566ffab5ab0f891c247cacae615f685b83f0d9e02283561761ea692b",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

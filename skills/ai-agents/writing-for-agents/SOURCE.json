@@ -1,0 +1,16 @@
+{
+  "repository": "mattpocock/skills",
+  "commit": "58af1d77d729302e277e034758973e42561a63f8",
+  "path": "skills/productivity/writing-for-agents/SKILL.md",
+  "url": "https://github.com/mattpocock/skills/tree/58af1d77d729302e277e034758973e42561a63f8/skills/productivity/writing-for-agents",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "1c0c4ebf2d221917591144f0ced4fe46dae13301cb3d6d93fc88ecf0dda6aed2",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: agents/openai.yaml"
+  ]
+}

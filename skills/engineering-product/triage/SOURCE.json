@@ -1,0 +1,16 @@
+{
+  "repository": "mattpocock/skills",
+  "commit": "58af1d77d729302e277e034758973e42561a63f8",
+  "path": "skills/engineering/triage/SKILL.md",
+  "url": "https://github.com/mattpocock/skills/tree/58af1d77d729302e277e034758973e42561a63f8/skills/engineering/triage",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "797f4371a4cea1b564ecfdc7a603089acf3c023454e47ccb0b3307c62de279f8",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: agents/openai.yaml"
+  ]
+}

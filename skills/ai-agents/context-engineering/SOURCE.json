@@ -1,0 +1,15 @@
+{
+  "repository": "addyosmani/agent-skills",
+  "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "path": "skills/context-engineering/SKILL.md",
+  "url": "https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/context-engineering",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "aaa46e0956c9c46a303772134fde44aab75db05a36b851b0b72526fb545650a7",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "repository": "vercel-labs/agent-skills",
+  "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "path": "skills/react-native-skills/SKILL.md",
+  "url": "https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-native-skills",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "aff91057282facb41ddc8873a482e19cfb928056fc32b350e1b084b16cb58dc2",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: metadata.json",
+    "LICENSE.txt added: upstream declares MIT in README and SKILL.md frontmatter but ships no license file"
+  ]
+}

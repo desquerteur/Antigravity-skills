@@ -1,0 +1,15 @@
+{
+  "repository": "addyosmani/agent-skills",
+  "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "path": "skills/incremental-implementation/SKILL.md",
+  "url": "https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/incremental-implementation",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "91364c5768309c0787a17f017de877cab40d199f1c2f320b007fc1f05188da72",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "repository": "addyosmani/agent-skills",
+  "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "path": "skills/observability-and-instrumentation/SKILL.md",
+  "url": "https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/observability-and-instrumentation",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "34a1c3889dfd2558692fcbf1ada020e71f41116722e30c1a7dbeb6268953d4cc",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

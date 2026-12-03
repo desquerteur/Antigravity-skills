@@ -1,0 +1,16 @@
+{
+  "repository": "obra/superpowers",
+  "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "path": "skills/subagent-driven-development/SKILL.md",
+  "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: scripts/review-package, scripts/sdd-repo, scripts/sdd-workspace, scripts/task-brief"
+  ]
+}

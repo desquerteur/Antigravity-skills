@@ -1,0 +1,16 @@
+{
+  "repository": "mattpocock/skills",
+  "commit": "58af1d77d729302e277e034758973e42561a63f8",
+  "path": "skills/misc/git-guardrails-claude-code/SKILL.md",
+  "url": "https://github.com/mattpocock/skills/tree/58af1d77d729302e277e034758973e42561a63f8/skills/misc/git-guardrails-claude-code",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "12d335b84bcf984b213b527014262233f27ffa1eb807db466832ff711b96f41f",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown import plus scripts/block-dangerous-git.sh (read and verified: reads hook JSON from stdin, blocks destructive git commands, no network)",
+    "Omitted non-markdown files: agents/openai.yaml"
+  ]
+}

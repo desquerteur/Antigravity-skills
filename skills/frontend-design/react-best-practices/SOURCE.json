@@ -1,0 +1,17 @@
+{
+  "repository": "vercel-labs/agent-skills",
+  "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "path": "skills/react-best-practices/SKILL.md",
+  "url": "https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "3286ace648b4d740317b9c1cb7fbd38600eaacc62a8b57ea5e06fd2992b5582e",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: metadata.json",
+    "LICENSE.txt added: upstream declares MIT in README and SKILL.md frontmatter but ships no license file"
+  ]
+}

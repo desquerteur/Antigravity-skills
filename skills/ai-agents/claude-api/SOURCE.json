@@ -1,0 +1,16 @@
+{
+  "repository": "anthropics/skills",
+  "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "path": "skills/claude-api/SKILL.md",
+  "url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api",
+  "license": "Apache-2.0",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "e75c17986617e22b08b8ed00f81e6e6d27f889ae0cea72946b648acf2a991f21",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: shared/evals/report/build-report-lite.mjs, shared/evals/report/runner-scaffold.mjs, shared/latency-optimization/latency_probe.py, shared/preserved-thinking-migration/drop_block_probe.py, shared/preserved-thinking-migration/prefix_diff.py"
+  ]
+}

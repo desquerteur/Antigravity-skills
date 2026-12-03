@@ -1,0 +1,16 @@
+{
+  "repository": "petergyang/no-ai-slop",
+  "commit": "000650b156983f5159695b441477f4e63b25dc85",
+  "path": "skills/no-ai-slop/SKILL.md",
+  "url": "https://github.com/petergyang/no-ai-slop/tree/000650b156983f5159695b441477f4e63b25dc85/skills/no-ai-slop",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "1c1abfa4e447e2e96f02832cc3d31d8b298184027aab1bb4cf5aa33179dc2f81",
+  "imported": "2026-12-03",
+  "changes": [
+    "Markdown-only import",
+    "Omitted non-markdown files: agents/openai.yaml"
+  ]
+}
