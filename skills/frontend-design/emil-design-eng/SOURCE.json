@@ -1,0 +1,15 @@
+{
+  "repository": "emilkowalski/skills",
+  "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+  "path": "skills/emil-design-eng/SKILL.md",
+  "url": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/emil-design-eng",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "9b54d1a70cae6b69c36d7f125a908451b2767706ab6e41a4c575316aff9e9bac",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

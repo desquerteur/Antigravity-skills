@@ -1,0 +1,15 @@
+{
+  "repository": "obsidianmd/obsidian-skills",
+  "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+  "path": "plugins/obsidian/skills/knap/SKILL.md",
+  "url": "https://github.com/obsidianmd/obsidian-skills/tree/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/knap",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "5c4223d65a30a0e0c181e7cc0299dfb6da7a4942638bf0bb4936965919e03ca2",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

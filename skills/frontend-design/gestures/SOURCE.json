@@ -1,0 +1,15 @@
+{
+  "repository": "emilkowalski/skills",
+  "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+  "path": "skills/gestures/SKILL.md",
+  "url": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/gestures",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "dda19521d39d25ccdaf18e4cb97f4d10e56e44cef315ba9f2945fcd631bc0b8f",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

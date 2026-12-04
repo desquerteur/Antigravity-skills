@@ -1,0 +1,15 @@
+{
+  "repository": "emilkowalski/skills",
+  "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+  "path": "skills/pick-ui-library/SKILL.md",
+  "url": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/pick-ui-library",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "e95afd926b9bf7d4dcf6a22c2308a0aae104358eaff070111c5a4b7ba10c445b",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

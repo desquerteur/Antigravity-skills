@@ -1,0 +1,15 @@
+{
+  "repository": "emilkowalski/skills",
+  "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+  "path": "skills/ask-sonner/SKILL.md",
+  "url": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/ask-sonner",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "3e41572684efae102d73fd73cc483a03d50041e33eb91d7ee1335b052e2495dd",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

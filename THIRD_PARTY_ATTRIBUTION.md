@@ -105,9 +105,17 @@ Import notes:
 | Source | Commit | Skills | License |
 | --- | --- | ---: | --- |
 | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | `000650b` | 1 (`no-ai-slop`) | MIT, Copyright (c) 2026 Peter Yang |
+
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `b37ebc7` | 3 (`ui-ux-pro-max`, `banner-design`, `slides`) | MIT, Copyright (c) 2024 Next Level Builder |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `952435f` | 1 (`design-taste-frontend`) | MIT, Copyright (c) 2026 Leonxlnx |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | `41d4d9a` | 9 (`caveman`, `caveman-commit`, `caveman-review`, `investigate-first`, `lean-build`, `migration`, `safe-refactor`, `surgical-patch`, `verify-and-stop`) | Apache-2.0 OR MIT, Julius Brussee |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `ebd8654` | 6 (`ponytail`, `ponytail-audit`, `ponytail-debt`, `ponytail-gain`, `ponytail-help`, `ponytail-review`) | MIT, Copyright (c) 2026 DietrichGebert |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | `08ef211` | 1 (`i-have-adhd`) | MIT, Copyright (c) 2026 Ayoub Ghriss |
+| [blader/humanizer](https://github.com/blader/humanizer) | `a32f244` | 1 (`humanizer`) | MIT, Copyright (c) 2025 Siqi Chen |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | `f2a50de` | 21 (animation, interaction and design-engineering skills; `prototype` imported as `emil-prototype`) | MIT, Copyright (c) 2026 Emil Kowalski |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | `9c9560a` | 7 (`defuddle`, `json-canvas`, `knap`, `obsidian-bases`, `obsidian-cli`, `obsidian-headless`, `obsidian-markdown`) | MIT, Copyright (c) 2026 Steph Ango (@kepano) |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | `c1c8a8c` | 1 (`security-audit`) | MIT, Copyright (c) 2025-2026 Cloudflare, Inc. |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | `8a6398c` | 1 (`diagram-design`) | MIT, Copyright (c) 2025 Cathryn Lavery |
 | [obra/superpowers](https://github.com/obra/superpowers) | `22f0b46` | 13 | MIT, Copyright (c) 2025 Jesse Vincent |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | `58af1d7` | 13 | MIT, Copyright (c) 2026 Matt Pocock |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `57d90c8` | 16 | MIT, Copyright (c) 2025 Addy Osmani |

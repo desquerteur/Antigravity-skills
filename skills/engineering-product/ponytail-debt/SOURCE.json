@@ -1,0 +1,15 @@
+{
+  "repository": "DietrichGebert/ponytail",
+  "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+  "path": "skills/ponytail-debt/SKILL.md",
+  "url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/skills/ponytail-debt",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "f0b59cb7e623f68568f2164864c757d41f0452d176c2f28b5b9b3c6b7ef3a799",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

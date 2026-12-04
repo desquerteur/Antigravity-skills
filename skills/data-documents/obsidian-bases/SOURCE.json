@@ -1,0 +1,15 @@
+{
+  "repository": "obsidianmd/obsidian-skills",
+  "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+  "path": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
+  "url": "https://github.com/obsidianmd/obsidian-skills/tree/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-bases",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "d08e5664884513068a2983c5784b0ba249393d48e0d67954ae4884e1cc225164",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

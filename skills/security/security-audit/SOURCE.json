@@ -1,0 +1,16 @@
+{
+  "repository": "cloudflare/security-audit-skill",
+  "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+  "path": "skills/security-audit/SKILL.md",
+  "url": "https://github.com/cloudflare/security-audit-skill/tree/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "2a68ab5531dfccedac2b054e0814f2b6517daae9887b3ee40afcc5d8a7063c3a",
+  "imported": "2026-12-04",
+  "changes": [
+    "Imported markdown, report schema and the two Node validators (read: fs/path/util only, no network, no child processes); tests omitted",
+    "Omitted files: validate-coverage-ledger.test.cjs, validate-findings.test.cjs"
+  ]
+}

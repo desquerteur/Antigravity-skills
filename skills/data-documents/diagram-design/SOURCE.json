@@ -1,0 +1,17 @@
+{
+  "repository": "cathrynlavery/diagram-design",
+  "commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+  "path": "skills/diagram-design/SKILL.md",
+  "url": "https://github.com/cathrynlavery/diagram-design/tree/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE",
+    "THIRD_PARTY_LICENSES.md"
+  ],
+  "source_sha256": "51e98798ce8a627db766dd02797bbc73054c88f6117d289d866deba3c97cf41a",
+  "imported": "2026-12-04",
+  "changes": [
+    "Imported SKILL.md, references, templates and the Python check/extract/export helpers (stdlib; export uses Playwright if installed). Omitted 300+ example HTML files, report_issue.py (opens GitHub issues via gh) and mcp_server.py",
+    "Omitted files: assets/example-arc-diagram-dark.html, assets/example-arc-diagram-full.html, assets/example-arc-diagram.html, assets/example-architecture-containment-dark.html, assets/example-architecture-containment-full.html, assets/example-architecture-containment.html, assets/example-architecture-dark.html, assets/example-architecture-delta-dark.html, assets/example-architecture-delta-full.html, assets/example-architecture-delta.html, assets/example-architecture-full.html, assets/example-architecture.html ..."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "repository": "obsidianmd/obsidian-skills",
+  "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+  "path": "plugins/obsidian/skills/obsidian-headless/SKILL.md",
+  "url": "https://github.com/obsidianmd/obsidian-skills/tree/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-headless",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "f05df7b89bcf26d43ae2dcd0b383630eac12d6ff77b7d9c53240af971f0c1d41",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}
