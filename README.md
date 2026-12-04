@@ -30,6 +30,10 @@ To update immediately from a shell:
 claude plugin update antigravity-skills@antigravity-skills
 ```
 
+## Copies that follow this repo
+
+On lexivers, the scheduled task "Autark AutoSync" checks this repo every 10 minutes. When `main` changes, it fast-forwards every local clone and mirrors the skills of the sources listed in `Workforce/entwicklung/autosync/shared-sources.txt` into Autark's shared skills folder (`Workforce/skills`). Change skills here, never in the copies.
+
 ## Sources and licenses
 
 Imported packages are pinned to upstream commits in their `SOURCE.json` files. These records include the original entrypoint hash and any local adaptations. See [THIRD_PARTY_ATTRIBUTION.md](THIRD_PARTY_ATTRIBUTION.md) and each package's legal notices for its license. Upstream terms remain in effect.
