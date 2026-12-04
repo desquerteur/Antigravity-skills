@@ -1,0 +1,16 @@
+{
+  "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "commit": "b37ebc7a00bbc9052216b908d6e6c12e869bc9c2",
+  "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/b37ebc7a00bbc9052216b908d6e6c12e869bc9c2/.claude/skills/ui-ux-pro-max",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "46fc071931f7982a7926bab8f5c4ec640ac486b44a7f81c79028600d2801e95c",
+  "imported": "2026-12-04",
+  "changes": [
+    "Full import incl. stdlib-only Python scripts (read: no network, no subprocess) and CSV/JSON data; tests omitted",
+    "Omitted files: scripts/tests/fixtures/catalogs/google-api.json, scripts/tests/fixtures/catalogs/google-catalog.json, scripts/tests/fixtures/catalogs/google-existing.csv, scripts/tests/fixtures/catalogs/google-metadata.json, scripts/tests/fixtures/catalogs/google-overrides.json, scripts/tests/fixtures/catalogs/icons-curated.csv, scripts/tests/fixtures/catalogs/phosphor-core.json, scripts/tests/fixtures/catalogs/phosphor-package.json, scripts/tests/fixtures/catalogs/phosphor-react-exports.json, scripts/tests/fixtures/catalogs/phosphor-react-package.json, scripts/tests/fixtures/relevance-baseline.json, scripts/tests/fixtures/relevance-cases.json ..."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "commit": "b37ebc7a00bbc9052216b908d6e6c12e869bc9c2",
+  "path": ".claude/skills/slides/SKILL.md",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/b37ebc7a00bbc9052216b908d6e6c12e869bc9c2/.claude/skills/slides",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "067a0d4a796713e0d2345eee313e51b12a1cc8310800c61c33ba73657fe98cd8",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

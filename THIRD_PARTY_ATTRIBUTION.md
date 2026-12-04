@@ -105,6 +105,9 @@ Import notes:
 | Source | Commit | Skills | License |
 | --- | --- | ---: | --- |
 | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | `000650b` | 1 (`no-ai-slop`) | MIT, Copyright (c) 2026 Peter Yang |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `b37ebc7` | 3 (`ui-ux-pro-max`, `banner-design`, `slides`) | MIT, Copyright (c) 2024 Next Level Builder |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `952435f` | 1 (`design-taste-frontend`) | MIT, Copyright (c) 2026 Leonxlnx |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | `41d4d9a` | 9 (`caveman`, `caveman-commit`, `caveman-review`, `investigate-first`, `lean-build`, `migration`, `safe-refactor`, `surgical-patch`, `verify-and-stop`) | Apache-2.0 OR MIT, Julius Brussee |
 | [obra/superpowers](https://github.com/obra/superpowers) | `22f0b46` | 13 | MIT, Copyright (c) 2025 Jesse Vincent |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | `58af1d7` | 13 | MIT, Copyright (c) 2026 Matt Pocock |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `57d90c8` | 16 | MIT, Copyright (c) 2025 Addy Osmani |

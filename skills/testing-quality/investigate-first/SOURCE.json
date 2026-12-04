@@ -1,0 +1,17 @@
+{
+  "repository": "JuliusBrussee/caveman",
+  "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "path": "skills/investigate-first/SKILL.md",
+  "url": "https://github.com/JuliusBrussee/caveman/tree/41d4d9afb04a62a4ced3285326998b44895493b1/skills/investigate-first",
+  "license": "Apache-2.0 OR MIT",
+  "license_files": [
+    "LICENSE",
+    "LICENSE-MIT"
+  ],
+  "source_sha256": "7cc19dd2fc457eb20d65c44dee4d1b72dcdfcd1617182f5bff666700f2a055d8",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import",
+    "Omitted files: agents/openai.yaml"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "repository": "JuliusBrussee/caveman",
+  "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "path": "skills/verify-and-stop/SKILL.md",
+  "url": "https://github.com/JuliusBrussee/caveman/tree/41d4d9afb04a62a4ced3285326998b44895493b1/skills/verify-and-stop",
+  "license": "Apache-2.0 OR MIT",
+  "license_files": [
+    "LICENSE",
+    "LICENSE-MIT"
+  ],
+  "source_sha256": "3d5599f49771b864eba94f27f456fda295c48c1a37fa6ba2f65fdcb13cc32acb",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import",
+    "Omitted files: agents/openai.yaml"
+  ]
+}

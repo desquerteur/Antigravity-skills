@@ -1,0 +1,16 @@
+{
+  "repository": "JuliusBrussee/caveman",
+  "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "path": "skills/caveman-commit/SKILL.md",
+  "url": "https://github.com/JuliusBrussee/caveman/tree/41d4d9afb04a62a4ced3285326998b44895493b1/skills/caveman-commit",
+  "license": "Apache-2.0 OR MIT",
+  "license_files": [
+    "LICENSE",
+    "LICENSE-MIT"
+  ],
+  "source_sha256": "c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "repository": "JuliusBrussee/caveman",
+  "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "path": "skills/migration/SKILL.md",
+  "url": "https://github.com/JuliusBrussee/caveman/tree/41d4d9afb04a62a4ced3285326998b44895493b1/skills/migration",
+  "license": "Apache-2.0 OR MIT",
+  "license_files": [
+    "LICENSE",
+    "LICENSE-MIT"
+  ],
+  "source_sha256": "fe7cf96a58b0521130fbb886dab2a326869d6ed0001e0306fd244014ba7a9662",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import",
+    "Omitted files: agents/openai.yaml"
+  ]
+}

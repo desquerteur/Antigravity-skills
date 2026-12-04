@@ -1,0 +1,15 @@
+{
+  "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "commit": "b37ebc7a00bbc9052216b908d6e6c12e869bc9c2",
+  "path": ".claude/skills/banner-design/SKILL.md",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/b37ebc7a00bbc9052216b908d6e6c12e869bc9c2/.claude/skills/banner-design",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "7dcd32451ad9d68e79d5bd8ac5124c34e296c91ffccff8513ed4f084f97cfede",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import"
+  ]
+}

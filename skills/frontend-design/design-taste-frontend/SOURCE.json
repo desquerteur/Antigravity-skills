@@ -1,0 +1,17 @@
+{
+  "repository": "Leonxlnx/taste-skill",
+  "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+  "path": "skills/taste-skill/SKILL.md",
+  "url": "https://github.com/Leonxlnx/taste-skill/tree/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "dfd1190acb78995c35294bc8bdd36aa14ce54aee9b0707ce9d6d12524209721f",
+  "imported": "2026-12-04",
+  "changes": [
+    "Removed the frontmatter Stop hook that auto-ran scripts/gate.mjs",
+    "Kept SKILL.md, references/*.md and library/*.json; omitted scripts and assets",
+    "Omitted files: assets/backgrounds/backgrounds.css, assets/backgrounds/backgrounds.js, assets/backgrounds/check.html, assets/backgrounds/check.mjs, assets/backgrounds/demo.html, assets/backgrounds/index.json, assets/backgrounds/pick.mjs, assets/components/_lab.html, assets/components/base.css, assets/components/fx-avatar/component.css, assets/components/fx-avatar/component.html, assets/components/fx-avatar/component.js ..."
+  ]
+}
