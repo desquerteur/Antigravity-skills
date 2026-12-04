@@ -126,3 +126,34 @@ Not imported in this pass:
 - Name or purpose duplicates of skills already in the library or in this batch (for example Matt Pocock's `tdd` and `code-review`, Addy Osmani's `test-driven-development`, and Anthropic skills that were already imported).
 - Vercel `writing-guidelines` and `web-design-guidelines` (no per-package license declaration), Anthropic `doc-coauthoring` (no license file), Anthropic `docx`/`xlsx`/`pdf`/`pptx` (source-available, not open license), and Anthropic `skill-creator` (depends on omitted scripts).
 - Optional helper scripts (for example the Superpowers brainstorming visual server and executing-plans task helpers) were omitted; each `SOURCE.json` lists them.
+
+## Book writing and publishing batch reviewed on December 4, 2026
+
+20 skills for long-form nonfiction work: writing and line/copy editing, plain-language and prose audits, citation and fact checking, source verification and archiving, data charts, typography, and Pandoc/Typst production. Illustration and image-generation skills were excluded on purpose. All skills sit in `skills/data-documents/`, are pinned to upstream commits in each `SOURCE.json`, and carry the upstream `LICENSE`.
+
+Review: every imported file was read or, for long reference files, read and pattern-scanned for remote-download/pipe-to-shell commands, encoded payloads, hidden Unicode (zero-width and bidi controls), credential paths, telemetry and prompt-injection phrases. Hits were ordinary documentation (API-key placeholders for PubMed/OpenAlex, which the scripts send only to those services). Kept scripts were checked for process execution and network use: `citation-management` talks only to doi.org, Crossref, DataCite, OpenAlex, NCBI E-utilities/PMC and arXiv; `scientific-writing` and `scientific-visualization` scripts are local-only; the two `pandoc` shell scripts call local pandoc/Chrome only.
+
+| Source | Commit | Skills | License |
+| --- | --- | ---: | --- |
+| [ghanemzadeh/claude-skills](https://github.com/ghanemzadeh/claude-skills) | `fae6681` | 1 (`line-and-copy-editor`) | MIT, Copyright (c) 2026 Nasser Ghanemzadeh |
+| [christopherkenny/skills](https://github.com/christopherkenny/skills) | `4682938` | 4 (`proofread`, `write-well`, `markdown-unwrap`, `latex-to-typst`) | MIT, Copyright (c) 2026 Christopher T. Kenny |
+| [buyoung/skills](https://github.com/buyoung/skills) | `ac48095` | 2 (`clear-writing`, `typst-creator`) | MIT, Copyright (c) 2026 BuYoungLee |
+| [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | `3027f20` | 1 (`writing-clearly-and-concisely`) | MIT, Copyright (c) 2026 Leonardo Flores |
+| [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | `4c84072` | 3 (`citation-management`, `scientific-visualization`, `scientific-writing`) | MIT, Copyright (c) 2025 K-Dense Inc. |
+| [ckorhonen/claude-skills](https://github.com/ckorhonen/claude-skills) | `68d57b8` | 1 (`practical-typography`) | MIT, Copyright (c) 2025 Chris Korhonen |
+| [jamditis/claude-skills-journalism](https://github.com/jamditis/claude-skills-journalism) | `dc20f2f` | 4 (`fact-check-workflow`, `source-verification`, `data-journalism`, `web-archiving`) | MIT, Copyright (c) 2025 Joe Amditis |
+| [eins78/agent-skills](https://github.com/eins78/agent-skills) | `ebb22c4` | 1 (`pandoc`) | MIT, Copyright (c) 2026 Max Albrecht |
+| [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) | `42241ae` | 1 (`data-visualization`) | MIT, Copyright (c) 2026 MC Dean |
+| [rhavekost/author-toolkit](https://github.com/rhavekost/author-toolkit) | `b5e15ef` | 2 (`narrative-nonfiction`, `prose-mechanics`) | MIT, Copyright (c) 2026 rhavekost |
+
+Changes made on import:
+- K-Dense skills: removed the "Citing Scientific Agent Skills" section, which instructed the agent to add the vendor's own paper to the user's manuscript references (a planted instruction). `citation-management`: omitted `scripts/search_google_scholar.py`, which can route requests through random free proxies.
+- `typst-creator`: markdown-only (evals and validator scripts omitted). jamditis skills: markdown-only (`agents/openai.yaml` omitted). `pandoc`: tests omitted.
+- `narrative-nonfiction`, `prose-mechanics`: the repository-level `references/finding-schema.json` was copied into each skill and the relative path adjusted.
+
+Not imported in this pass:
+- Licensing: apcamargo/typst-skills, jwynia/agent-skills and openai/plugins `visualize-data` (no license file); bahayonghang/academic-writing-skills (PolyForm Noncommercial); aktsmm `book-writing-workspace`/`fact-check` (CC BY-NC-SA); netresearch/german-technical-writing-skill and gauravmm `typst-author` (CC BY-SA, not MIT/Apache); Anthropic `doc-coauthoring` (no license file) and `pdf`/`docx` (source-available); K-Dense `matplotlib`/`seaborn` (SKILL.md declares the library licenses, not MIT).
+- Scope: Orchestra `academic-plotting` and K-Dense `literature-review` (AI image generation via Gemini/OpenRouter); K-Dense `research-lookup` (paid Parallel/OpenRouter APIs); eins78 `pdf-zine` (installs a script via curl); jamditis `pdf-design` (one organisation's branding and remote upload), `editorial-workflow` (newsroom assignment tracking), `academic-writing` (grant/compliance); christopherkenny `assess-outline` (empirical research papers); K-Dense `peer-review` (reviewing others' manuscripts); Owl-Listener UI typography/grid/critique skills (screen UI, not print).
+- Duplicates of skills already in the library: wshobson `avoid-ai-writing`, jamditis `ai-writing-detox`, coreyhaines31 `copy-editing` (covered by `humanizer`, `no-ai-slop` and the new `line-and-copy-editor`); YPares `typst-writer` (already at the root); wshobson accessibility skills.
+- Coupled to their own repositories: tobyilee/book-writer (Korean, needs the repo's orchestrator and genre profiles), nolte `lektorat-apply`/`lektorat-auto-revise` (need the repo's spec/ and agents), YPares `research-assistant` (Jinja template placeholders), smerchek `markdown-to-epub` (ebooklib scripts; the `pandoc` skill covers EPUB), buyoung `document-writing` (design-system tooling) and `iterative-self-review`.
+- leanpub/ghostai: repository not publicly reachable at review time.

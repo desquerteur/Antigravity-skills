@@ -1,0 +1,19 @@
+{
+  "repository": "jamditis/claude-skills-journalism",
+  "commit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "path": "journalism-core/skills/data-journalism/SKILL.md",
+  "url": "https://github.com/jamditis/claude-skills-journalism/tree/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/data-journalism",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "02892e65a014bc2fef477d70ef8297a00d277db65f51c80523456493ca271fe4",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import",
+    "Omitted agents/openai.yaml (Codex UI metadata)"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml"
+  ]
+}

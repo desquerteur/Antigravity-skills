@@ -1,0 +1,15 @@
+{
+  "repository": "christopherkenny/skills",
+  "commit": "4682938542db25c2169909cb4bf494d7a772bd30",
+  "path": "skills/write-well/SKILL.md",
+  "url": "https://github.com/christopherkenny/skills/tree/4682938542db25c2169909cb4bf494d7a772bd30/skills/write-well",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "9deca6b3ffb45038530ef3d9cb5224673a6bf73ce2c62ad1c4233cb25bd91b3b",
+  "imported": "2026-12-04",
+  "changes": [
+    "Imported unchanged"
+  ]
+}

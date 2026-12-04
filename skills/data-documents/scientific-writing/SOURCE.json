@@ -1,0 +1,15 @@
+{
+  "repository": "K-Dense-AI/claude-scientific-skills",
+  "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
+  "path": "skills/scientific-writing/SKILL.md",
+  "url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3/skills/scientific-writing",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "234b312260c19946fbe0975304ca20d76ed624f704569f763b94d0d1f35a2d74",
+  "imported": "2026-12-04",
+  "changes": [
+    "Removed the 'Citing Scientific Agent Skills' section, which told the agent to add the vendor's paper to the user's references"
+  ]
+}
