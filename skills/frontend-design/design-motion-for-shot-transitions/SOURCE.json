@@ -1,0 +1,16 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/procedural-film/design-motion-for-shot-transitions/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/procedural-film/design-motion-for-shot-transitions",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "5b8d4ce4648d5acd0428c55cf25f5c1521b3828c4f73486c82230edfb9751304",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": []
+}

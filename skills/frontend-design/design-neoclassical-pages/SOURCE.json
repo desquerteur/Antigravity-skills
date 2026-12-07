@@ -1,0 +1,20 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/design-neoclassical-pages/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/design-neoclassical-pages",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "0e6ee85347ee38aba9aa80138e31933ed4bbe7400d092ffdc8c03c9e8a37e07a",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "demo/assets/harbor.webp",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

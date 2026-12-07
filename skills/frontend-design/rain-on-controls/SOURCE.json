@@ -1,0 +1,20 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/rain-on-controls/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/rain-on-controls",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "cad78af4175b0945ee245476cc06f6413596f4303e16be611d8b93f16e92d3c2",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml",
+    "assets/impacts.glsl",
+    "assets/preview.jpg"
+  ]
+}

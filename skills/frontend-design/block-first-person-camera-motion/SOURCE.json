@@ -1,0 +1,16 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/procedural-film/block-first-person-camera-motion/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/procedural-film/block-first-person-camera-motion",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "b8634d801b7e46525bcec45eafbb157ed1e8f7831e46a7299df5c869d623f8e0",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": []
+}

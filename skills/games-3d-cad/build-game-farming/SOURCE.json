@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/game-development/build-game-farming/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/game-development/build-game-farming",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "b9fc57204b6431d704716ff66f8a440a5a058dffc900dc465bad45690c683003",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "LICENSE",
+    "agents/openai.yaml",
+    "scripts/farming.mjs",
+    "scripts/farming.test.mjs"
+  ]
+}

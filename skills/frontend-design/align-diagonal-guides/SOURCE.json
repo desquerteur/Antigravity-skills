@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/align-diagonal-guides/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/align-diagonal-guides",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "eba9bcd851c0c50dfc52de52ecc99d2180ece88490a1a278646929526aeeba4b",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml",
+    "assets/guides.css",
+    "assets/guides.html",
+    "assets/preview.jpg"
+  ]
+}

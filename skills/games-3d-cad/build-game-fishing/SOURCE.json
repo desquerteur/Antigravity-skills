@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/game-development/build-game-fishing/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/game-development/build-game-fishing",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "dd8af9a7dbf701073875356f8abb0668ffa533f51d7945fd4a13c4ae09a5eef8",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "LICENSE",
+    "agents/openai.yaml",
+    "scripts/fishing.mjs",
+    "scripts/fishing.test.mjs"
+  ]
+}

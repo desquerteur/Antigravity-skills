@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/reveal-ink-on-hover",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "307f71bdabc3908b6653be8cd5db7d1db6cfd8c72938504b98d1342932f38a07",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "demo/assets/steel-proof.webp",
+    "demo/assets/steel.webp",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

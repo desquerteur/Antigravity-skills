@@ -1,0 +1,19 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/video-editing/short-twin-camera/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/video-editing/short-twin-camera",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "0ac61177419592ebe078139e973c88fbeff8a7494ab8e9da1770c0d7958ed5cb",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "scripts/half.py",
+    "scripts/twin_batch.mjs"
+  ]
+}

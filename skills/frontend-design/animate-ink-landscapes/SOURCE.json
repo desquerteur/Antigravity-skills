@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/animate-ink-landscapes",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "78de739a611c8c5a46c1d78cb56d9ff917abf33a311c9df6e76e5490c0f9beb7",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "demo/assets/ferry-ink.webp",
+    "demo/assets/ferry-wash.webp",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

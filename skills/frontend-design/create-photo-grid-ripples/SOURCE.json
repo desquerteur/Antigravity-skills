@@ -1,0 +1,30 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/create-photo-grid-ripples/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/create-photo-grid-ripples",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "ad1e16f2f31b803ab033fbecda2771d78167ededa583653e024d41e91054f46f",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml",
+    "demo/assets/THREE-LICENSE.txt",
+    "demo/assets/district-dawn.webp",
+    "demo/assets/main.js",
+    "demo/assets/particles.js",
+    "demo/assets/ripple.js",
+    "demo/assets/silver-rain-depth.webp",
+    "demo/assets/silver-rain.png",
+    "demo/assets/surface-grid.js",
+    "demo/assets/three.core.min.js",
+    "demo/assets/three.module.min.js",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

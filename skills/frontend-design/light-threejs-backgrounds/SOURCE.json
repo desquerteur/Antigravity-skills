@@ -1,0 +1,38 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/light-threejs-backgrounds/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/light-threejs-backgrounds",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "79006e4e264343c84b69a7ab0a04fa35d9703360058a4d82e3d36391499c12c8",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml",
+    "demo/assets/THREE-LICENSE.txt",
+    "demo/assets/addons/geometries/RoundedBoxGeometry.js",
+    "demo/assets/addons/utils/BufferGeometryUtils.js",
+    "demo/assets/aerial-line.js",
+    "demo/assets/city.js",
+    "demo/assets/district-beacon.js",
+    "demo/assets/district-dawn.webp",
+    "demo/assets/district-detail.js",
+    "demo/assets/district-light.js",
+    "demo/assets/district-materials.js",
+    "demo/assets/district-sky.js",
+    "demo/assets/district-transit.js",
+    "demo/assets/main.js",
+    "demo/assets/materials.js",
+    "demo/assets/rain-street.js",
+    "demo/assets/render-size.js",
+    "demo/assets/three.core.min.js",
+    "demo/assets/three.module.min.js",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

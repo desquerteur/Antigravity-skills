@@ -1,0 +1,24 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/paint-ink-on-scroll/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/paint-ink-on-scroll",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "ea2bc2e464b6dc5a527a47180e1926eaa7f9f608ce0c94151273a1eb7c549b2b",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml",
+    "demo/assets/main.js",
+    "demo/assets/painted-drawings.js",
+    "demo/assets/studio-atlas-ink.png",
+    "demo/assets/ueno-rail-ink.png",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

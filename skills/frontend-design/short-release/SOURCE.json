@@ -1,13 +1,13 @@
 {
   "repository": "MengTo/Skills",
-  "commit": "ed2b99cf64df306e24bd718c5e213450cc41a586",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
   "path": "agent-skills/video-editing/short-release/SKILL.md",
-  "url": "https://github.com/MengTo/Skills/tree/ed2b99cf64df306e24bd718c5e213450cc41a586/agent-skills/video-editing/short-release",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/video-editing/short-release",
   "license": "MIT",
   "license_files": [
     "LICENSE.txt"
   ],
-  "source_sha256": "2be7deecafe21a9c8d7d498f1c9f9ad20a090ede1c4132352e3d035b83c788ab",
+  "source_sha256": "da88576e479207de6e301f3ccde0353498aef900f91aefb474c4ee8533aa8d73",
   "changes": [
     "Markdown files only; scripts and binary assets omitted per library rule",
     "Added license: MIT to frontmatter"

@@ -1,0 +1,32 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/web-design/relight-windblown-portraits/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/web-design/relight-windblown-portraits",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "754b5147008cbc405c9ff046c7f1b6fab4b5006dd269de2dd9bd6d8769a666aa",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml",
+    "demo/assets/THREE-LICENSE.txt",
+    "demo/assets/district-dawn.webp",
+    "demo/assets/flyaways.js",
+    "demo/assets/main.js",
+    "demo/assets/relight.js",
+    "demo/assets/silver-rain-depth.webp",
+    "demo/assets/silver-rain-fibers.webp",
+    "demo/assets/silver-rain-masks.png",
+    "demo/assets/silver-rain-surface.png",
+    "demo/assets/silver-rain.png",
+    "demo/assets/three.core.min.js",
+    "demo/assets/three.module.min.js",
+    "demo/index.html",
+    "demo/preview.jpg"
+  ]
+}

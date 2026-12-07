@@ -1,0 +1,21 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/game-development/build-game-cooking/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/game-development/build-game-cooking",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "cd0e7d2ac33516a8bab8a56d103b32adc496a3caac5fb0cf0a0c30001e50819e",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "LICENSE",
+    "agents/openai.yaml",
+    "scripts/cooking.mjs",
+    "scripts/cooking.test.mjs"
+  ]
+}

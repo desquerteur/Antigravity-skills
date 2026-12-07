@@ -1,0 +1,37 @@
+{
+  "repository": "MengTo/Skills",
+  "commit": "ce62413effcfca620acaa36b983bb97732c562b8",
+  "path": "agent-skills/video-editing/techniques-short/SKILL.md",
+  "url": "https://github.com/MengTo/Skills/tree/ce62413effcfca620acaa36b983bb97732c562b8/agent-skills/video-editing/techniques-short",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE.txt"
+  ],
+  "source_sha256": "26cef4ae423244c03dc945336848bbb8da01a180c1d85637fc60e7aa0cfe11d4",
+  "changes": [
+    "Markdown files only; scripts and binary assets omitted per library rule",
+    "Added license: MIT to frontmatter"
+  ],
+  "omitted_files": [
+    "example/scenes.py",
+    "example/short.json",
+    "example/takes.mjs",
+    "scripts/check.sh",
+    "scripts/compose.py",
+    "scripts/export.sh",
+    "scripts/lib.mjs",
+    "scripts/lipsync.py",
+    "scripts/mix.py",
+    "scripts/new.sh",
+    "scripts/ocr.swift",
+    "scripts/overlay.html",
+    "scripts/py.sh",
+    "scripts/rec.mjs",
+    "scripts/render.mjs",
+    "scripts/safe.mjs",
+    "scripts/sheets.sh",
+    "scripts/slots.py",
+    "scripts/take.sh",
+    "scripts/timeline.py"
+  ]
+}
